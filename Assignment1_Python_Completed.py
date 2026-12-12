@@ -1,5 +1,5 @@
 # 통계학입문 과제 1 — 정규분포 (Python 학생용)
-# 이름: SHI SHOURAN (석수연)  학번: 2023100239
+# 이름: SHI HUIJING  학번: 2026123178
 # 목표: 정규분포의 표준화, 확률, 분위수, 확률밀도 그래프를 계산함
 # 실행 전: pip install numpy scipy matplotlib
 
